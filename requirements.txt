@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+pytest>=7.0
+
+# 说明：图表用纯 Python 生成 SVG（src/chart.py），刻意不依赖 matplotlib。
+# 行情抓取只用标准库 urllib，不需要 requests / akshare / tushare。
